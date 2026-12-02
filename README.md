@@ -31,7 +31,7 @@ Coming soon! Currently working on improving my projects.
 ### 🤝 Connect With Me
 
 - GitHub: [@yasaswiniuppala](https://github.com/yasaswiniuppala)
-- LinkedIn: Add your LinkedIn URL here
+- LinkedIn: https://www.linkedin.com/in/yasaswini-sarath-uppala-581688349/
 
 ---
 
